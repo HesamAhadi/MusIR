@@ -1,0 +1,16 @@
+* text=auto eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.wsnl text eol=lf
+*.sbml text eol=lf
+*.mll text eol=lf
+*.gml text eol=lf
+*.svg text eol=lf
+*.mid binary
+*.midi binary
+*.dll binary
+*.exe binary
