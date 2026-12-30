@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use MusIR or its formal language specifications in your research, please cite it as below."
+title: "MusIR: A Zero-Dependency Hub-and-Spoke Compiler Ecosystem and Universal Intermediate Representation for Symbolic Music"
+authors:
+  - family-names: "Ahadi"
+    given-names: "Hesamodin"
+version: "1.0.0"
+date-released: "2026-12-31"
+license: "MIT"
+repository-code: "https://github.com/HesamAhadi/MusIR"

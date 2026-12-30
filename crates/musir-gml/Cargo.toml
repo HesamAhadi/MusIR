@@ -1,0 +1,10 @@
+[package]
+name = "musir-gml"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Graphical Music Language (GML) parser, Tarjan SCC & loop-isomorphism validator (E-GML001..W-GML001), Performer VM, O(N log N) Suffix-Array loop discovery, and DOT/SVG renderer."
+
+[dependencies]
+musir-core = { path = "../musir-core" }

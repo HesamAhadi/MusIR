@@ -1,0 +1,10 @@
+[package]
+name = "musir-mll"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Multi-Linear Language (MLL) parser, validator (E-M001..W-M001), MLL_abs/MLL_rel codec, and Hungarian bipartite voice-leading encoder."
+
+[dependencies]
+musir-core = { path = "../musir-core" }

@@ -1,0 +1,21 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/musir-core",
+    "crates/musir-midi",
+    "crates/musir-musicxml",
+    "crates/musir-wsnl",
+    "crates/musir-sbml",
+    "crates/musir-mll",
+    "crates/musir-gml",
+    "crates/musir-ffi",
+    "crates/musir-cli",
+    "crates/musir-tests",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+authors = ["Hesamodin Ahadi"]
+license = "MIT"
+repository = "[https://github.com/HesamAhadi/MusIR](https://github.com/HesamAhadi/MusIR)"

@@ -1,0 +1,10 @@
+[package]
+name = "musir-midi"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Zero-dependency Standard MIDI File (SMF Type 0/1) front-end and back-end for MusIR with exact rational time."
+
+[dependencies]
+musir-core = { path = "../musir-core" }

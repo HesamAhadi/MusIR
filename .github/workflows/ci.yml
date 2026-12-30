@@ -1,0 +1,22 @@
+name: MusIR CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+      - run: cargo test --workspace --release
+      - run: cargo clippy --workspace --all-targets -- -D warnings
+      - run: cargo run --release -p musir-cli -- verify-roundtrip examples/fugue_snippet.wsnl
+      - run: cargo run --release -p musir-cli -- verify-roundtrip examples/ostinato_variation.mll

@@ -1,0 +1,10 @@
+[package]
+name = "musir-sbml"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Sparse Block-Matrix Language with Local Duration Encoding (SBML-LDE) parser, 4D sparse tensor, static semantic validator (E-S001..E-S008), decoder, and encoder."
+
+[dependencies]
+musir-core = { path = "../musir-core" }

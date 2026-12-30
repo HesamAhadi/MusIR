@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="6888" height="310" viewBox="0 0 6888 310">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#22c55e"/></marker>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#0b1120"/>
+  <text x="24" y="30" fill="#f8fafc" font-family="Consolas,monospace" font-size="15" font-weight="bold">MusIR Graphical Music Language (GML) Topology</text>
+  <text x="24" y="55" fill="#cbd5e1" font-family="Consolas,monospace" font-size="12">Page: Drums (46 vertices, 28 loops)</text>
+  <rect x="176.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="184.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L1 (repeat 11)</text>
+  <rect x="324.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="332.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L2 (repeat 3)</text>
+  <rect x="472.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="480.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L3 (repeat 9)</text>
+  <rect x="916.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="924.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L4 (repeat 7)</text>
+  <rect x="1212.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="1220.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L5 (repeat 5)</text>
+  <rect x="1360.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="1368.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L6 (repeat 5)</text>
+  <rect x="1804.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="1812.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L7 (repeat 4)</text>
+  <rect x="1952.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="1960.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L8 (repeat 3)</text>
+  <rect x="2100.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="2108.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L9 (repeat 2)</text>
+  <rect x="2248.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="2256.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L10 (repeat 2)</text>
+  <rect x="2396.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="2404.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L11 (repeat 2)</text>
+  <rect x="2544.0" y="75.0" width="280.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="2552.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L12 (repeat 2)</text>
+  <rect x="2840.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="2848.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L13 (repeat 11)</text>
+  <rect x="2988.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="2996.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L14 (repeat 5)</text>
+  <rect x="3432.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="3440.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L15 (repeat 7)</text>
+  <rect x="3580.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="3588.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L16 (repeat 5)</text>
+  <rect x="3876.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="3884.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L17 (repeat 7)</text>
+  <rect x="4172.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="4180.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L18 (repeat 3)</text>
+  <rect x="4764.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="4772.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L19 (repeat 5)</text>
+  <rect x="4912.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="4920.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L20 (repeat 2)</text>
+  <rect x="5060.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="5068.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L21 (repeat 4)</text>
+  <rect x="5208.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="5216.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L22 (repeat 2)</text>
+  <rect x="5504.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="5512.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L23 (repeat 7)</text>
+  <rect x="5800.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="5808.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L24 (repeat 2)</text>
+  <rect x="6096.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="6104.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L25 (repeat 5)</text>
+  <rect x="6244.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="6252.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L26 (repeat 3)</text>
+  <rect x="6540.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="6548.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L27 (repeat 3)</text>
+  <rect x="6688.0" y="75.0" width="132.0" height="108.0" rx="10" fill="#0c4a6e" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="6696.0" y="91.0" fill="#38bdf8" font-family="Consolas,monospace" font-size="11">loop @L28 (repeat 3)</text>
+  <path d="M 242.0 149.0 Q 242.0 185.0 242.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="148.0" y1="126.0" x2="186.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="167.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/4</text>
+  <path d="M 390.0 149.0 Q 390.0 185.0 390.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 241.0 92.0 334.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 538.0 149.0 Q 538.0 185.0 538.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 389.0 92.0 630.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="740.0" y1="126.0" x2="778.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="759.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/4</text>
+  <path d="M 982.0 149.0 Q 982.0 185.0 982.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="888.0" y1="126.0" x2="926.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="907.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/8</text>
+  <line x1="1036.0" y1="126.0" x2="1074.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="1055.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">5/16</text>
+  <path d="M 1278.0 149.0 Q 1278.0 185.0 1278.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 685.0 92.0 1222.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 1426.0 149.0 Q 1426.0 185.0 1426.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="1480.0" y1="126.0" x2="1518.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="1499.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">5/16</text>
+  <path d="M 148.0 126.0 Q 907.0 92.0 1666.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 1870.0 149.0 Q 1870.0 185.0 1870.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="1776.0" y1="126.0" x2="1814.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="1795.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/4</text>
+  <path d="M 2018.0 149.0 Q 2018.0 185.0 2018.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 2166.0 149.0 Q 2166.0 185.0 2166.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="2072.0" y1="126.0" x2="2110.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="2091.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">5/16</text>
+  <path d="M 2314.0 149.0 Q 2314.0 185.0 2314.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 1203.0 92.0 2258.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 2462.0 149.0 Q 2462.0 185.0 2462.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="2664.0" y1="126.0" x2="2702.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="2683.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/4</text>
+  <path d="M 2758.0 149.0 Q 2684.0 185.0 2610.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="2516.0" y1="126.0" x2="2554.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="2535.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/8</text>
+  <path d="M 2906.0 149.0 Q 2906.0 185.0 2906.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 1499.0 92.0 2850.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 3054.0 149.0 Q 3054.0 185.0 3054.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="3108.0" y1="126.0" x2="3146.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="3127.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/8</text>
+  <path d="M 148.0 126.0 Q 1721.0 92.0 3294.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 3498.0 149.0 Q 3498.0 185.0 3498.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="3404.0" y1="126.0" x2="3442.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="3423.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/4</text>
+  <path d="M 3646.0 149.0 Q 3646.0 185.0 3646.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="3700.0" y1="126.0" x2="3738.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="3719.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/8</text>
+  <path d="M 3942.0 149.0 Q 3942.0 185.0 3942.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 2017.0 92.0 3886.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 148.0 126.0 Q 2091.0 92.0 4034.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 4238.0 149.0 Q 4238.0 185.0 4238.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="4144.0" y1="126.0" x2="4182.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="4163.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/4</text>
+  <line x1="4292.0" y1="126.0" x2="4330.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="4311.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/8</text>
+  <line x1="4440.0" y1="126.0" x2="4478.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="4459.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/16</text>
+  <path d="M 148.0 126.0 Q 2387.0 92.0 4626.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 4830.0 149.0 Q 4830.0 185.0 4830.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="4736.0" y1="126.0" x2="4774.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="4755.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/4</text>
+  <path d="M 4978.0 149.0 Q 4978.0 185.0 4978.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 5126.0 149.0 Q 5126.0 185.0 5126.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 2609.0 92.0 5070.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 5274.0 149.0 Q 5274.0 185.0 5274.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="5180.0" y1="126.0" x2="5218.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="5199.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">5/16</text>
+  <path d="M 148.0 126.0 Q 2757.0 92.0 5366.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 5570.0 149.0 Q 5570.0 185.0 5570.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <line x1="5476.0" y1="126.0" x2="5514.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="5495.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/4</text>
+  <line x1="5624.0" y1="126.0" x2="5662.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="5643.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/8</text>
+  <path d="M 5866.0 149.0 Q 5866.0 185.0 5866.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 2979.0 92.0 5810.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="5920.0" y1="126.0" x2="5958.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="5939.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">1/4</text>
+  <path d="M 6162.0 149.0 Q 6162.0 185.0 6162.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 3127.0 92.0 6106.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 6310.0 149.0 Q 6310.0 185.0 6310.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 3201.0 92.0 6254.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="6364.0" y1="126.0" x2="6402.0" y2="126.0" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="6383.0" y="120.0" fill="#94a3b8" font-family="Consolas,monospace" font-size="9" text-anchor="middle">5/16</text>
+  <path d="M 6606.0 149.0 Q 6606.0 185.0 6606.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 3349.0 92.0 6550.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 6754.0 149.0 Q 6754.0 185.0 6754.0 149.0" fill="none" stroke="#38bdf8" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <path d="M 148.0 126.0 Q 3423.0 92.0 6698.0 126.0" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="444.0" y1="126.0" x2="482.0" y2="126.0" stroke="#22c55e" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrow-green)"/>
+  <text x="463.0" y="118.0" fill="#4ade80" font-family="Consolas,monospace" font-size="9" text-anchor="middle">transform</text>
+  <line x1="1332.0" y1="126.0" x2="1370.0" y2="126.0" stroke="#22c55e" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrow-green)"/>
+  <text x="1351.0" y="118.0" fill="#4ade80" font-family="Consolas,monospace" font-size="9" text-anchor="middle">transform</text>
+  <line x1="1924.0" y1="126.0" x2="1962.0" y2="126.0" stroke="#22c55e" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrow-green)"/>
+  <text x="1943.0" y="118.0" fill="#4ade80" font-family="Consolas,monospace" font-size="9" text-anchor="middle">transform</text>
+  <line x1="2368.0" y1="126.0" x2="2406.0" y2="126.0" stroke="#22c55e" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrow-green)"/>
+  <text x="2387.0" y="118.0" fill="#4ade80" font-family="Consolas,monospace" font-size="9" text-anchor="middle">transform</text>
+  <line x1="2960.0" y1="126.0" x2="2998.0" y2="126.0" stroke="#22c55e" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrow-green)"/>
+  <text x="2979.0" y="118.0" fill="#4ade80" font-family="Consolas,monospace" font-size="9" text-anchor="middle">transform</text>
+  <line x1="3552.0" y1="126.0" x2="3590.0" y2="126.0" stroke="#22c55e" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrow-green)"/>
+  <text x="3571.0" y="118.0" fill="#4ade80" font-family="Consolas,monospace" font-size="9" text-anchor="middle">transform</text>
+  <line x1="4884.0" y1="126.0" x2="4922.0" y2="126.0" stroke="#22c55e" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrow-green)"/>
+  <text x="4903.0" y="118.0" fill="#4ade80" font-family="Consolas,monospace" font-size="9" text-anchor="middle">transform</text>
+  <rect x="40.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#14532d" stroke="#22c55e" stroke-width="1.6"/>
+  <text x="94.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@start</text>
+  <text x="94.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">rest (1/16)</text>
+  <rect x="188.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="242.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v1</text>
+  <text x="242.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="336.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="390.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v2</text>
+  <text x="390.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/8)</text>
+  <rect x="484.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="538.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v3</text>
+  <text x="538.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="632.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="686.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v4</text>
+  <text x="686.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="780.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="834.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v5</text>
+  <text x="834.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/8)</text>
+  <rect x="928.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="982.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v6</text>
+  <text x="982.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="1076.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="1130.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v7</text>
+  <text x="1130.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="1224.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="1278.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v8</text>
+  <text x="1278.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/8)</text>
+  <rect x="1372.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="1426.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v9</text>
+  <text x="1426.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="1520.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="1574.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v10</text>
+  <text x="1574.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="1668.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="1722.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v11</text>
+  <text x="1722.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="1816.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="1870.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v12</text>
+  <text x="1870.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/8)</text>
+  <rect x="1964.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="2018.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v13</text>
+  <text x="2018.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="2112.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="2166.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v14</text>
+  <text x="2166.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="2260.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="2314.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v15</text>
+  <text x="2314.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="2408.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="2462.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v16</text>
+  <text x="2462.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/8)</text>
+  <rect x="2556.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="2610.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v17</text>
+  <text x="2610.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="2704.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="2758.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v18</text>
+  <text x="2758.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="2852.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="2906.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v19</text>
+  <text x="2906.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/8)</text>
+  <rect x="3000.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="3054.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v20</text>
+  <text x="3054.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/16)</text>
+  <rect x="3148.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="3202.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v21</text>
+  <text x="3202.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/16)</text>
+  <rect x="3296.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="3350.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v22</text>
+  <text x="3350.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="3444.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="3498.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v23</text>
+  <text x="3498.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/8)</text>
+  <rect x="3592.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="3646.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v24</text>
+  <text x="3646.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/16)</text>
+  <rect x="3740.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="3794.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v25</text>
+  <text x="3794.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/16)</text>
+  <rect x="3888.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="3942.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v26</text>
+  <text x="3942.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="4036.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="4090.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v27</text>
+  <text x="4090.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="4184.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="4238.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v28</text>
+  <text x="4238.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/8)</text>
+  <rect x="4332.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="4386.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v29</text>
+  <text x="4386.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/16)</text>
+  <rect x="4480.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="4534.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v30</text>
+  <text x="4534.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="4628.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="4682.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v31</text>
+  <text x="4682.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="4776.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="4830.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v32</text>
+  <text x="4830.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/16)</text>
+  <rect x="4924.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="4978.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v33</text>
+  <text x="4978.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C2 (1/4)</text>
+  <rect x="5072.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="5126.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v34</text>
+  <text x="5126.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="5220.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="5274.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v35</text>
+  <text x="5274.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="5368.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="5422.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v36</text>
+  <text x="5422.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="5516.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="5570.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v37</text>
+  <text x="5570.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/16)</text>
+  <rect x="5664.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="5718.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v38</text>
+  <text x="5718.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/16)</text>
+  <rect x="5812.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="5866.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v39</text>
+  <text x="5866.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="5960.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="6014.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v40</text>
+  <text x="6014.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">C#2 (1/16)</text>
+  <rect x="6108.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="6162.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v41</text>
+  <text x="6162.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="6256.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="6310.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v42</text>
+  <text x="6310.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="6404.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.6"/>
+  <text x="6458.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v43</text>
+  <text x="6458.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="6552.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="6606.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v44</text>
+  <text x="6606.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+  <rect x="6700.0" y="103.0" width="108.0" height="46.0" rx="8" fill="#1e293b" stroke="#60a5fa" stroke-width="1.6"/>
+  <text x="6754.0" y="121.0" fill="#f8fafc" font-family="Consolas,monospace" font-size="10" font-weight="bold" text-anchor="middle">@v45</text>
+  <text x="6754.0" y="138.0" fill="#cbd5e1" font-family="Consolas,monospace" font-size="10" text-anchor="middle">D2 (1/4)</text>
+</svg>

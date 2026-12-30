@@ -1,0 +1,40 @@
+// Sample WSNL score with barline tie, chord, and repeat
+SCORE TEMPO=120 {
+  PART "Piano" {
+    STAFF id="upper" CLEF=G {
+      MEASURE id="m1" TIME=4/4 REPEAT="start" {
+        VOICE id="v1" {
+          NOTE PITCH=C5 DURATION=1/4 DYNAMIC=mf;
+          NOTE PITCH=D5 DURATION=1/4;
+          NOTE PITCH=E5 DURATION=1/4;
+          NOTE PITCH=F5 DURATION=1/4 TIE=start;
+        }
+      }
+      MEASURE id="m2" REPEAT="end" {
+        VOICE id="v1" {
+          NOTE PITCH=F5 DURATION=1/4 TIE=stop;
+          NOTE PITCH=G5 DURATION=1/4 DYNAMIC=f;
+          CHORD {
+            NOTE PITCH=C5 DURATION=1/2;
+            NOTE PITCH=E5 DURATION=1/2;
+            NOTE PITCH=G5 DURATION=1/2;
+          };
+        }
+      }
+    }
+    STAFF id="lower" CLEF=F {
+      MEASURE id="m1" TIME=4/4 REPEAT="start" {
+        VOICE id="v1" {
+          NOTE PITCH=C3 DURATION=1/2 DYNAMIC=mp;
+          NOTE PITCH=G3 DURATION=1/2;
+        }
+      }
+      MEASURE id="m2" REPEAT="end" {
+        VOICE id="v1" {
+          NOTE PITCH=F3 DURATION=1/2;
+          NOTE PITCH=C3 DURATION=1/2;
+        }
+      }
+    }
+  }
+}

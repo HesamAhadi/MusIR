@@ -1,0 +1,19 @@
+[package]
+name = "musir-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "musir"
+path = "src/main.rs"
+
+[dependencies]
+musir-core = { path = "../musir-core" }
+musir-midi = { path = "../musir-midi" }
+musir-musicxml = { path = "../musir-musicxml" }
+musir-wsnl = { path = "../musir-wsnl" }
+musir-sbml = { path = "../musir-sbml" }
+musir-mll = { path = "../musir-mll" }
+musir-gml = { path = "../musir-gml" }

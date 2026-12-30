@@ -1,0 +1,10 @@
+[package]
+name = "musir-musicxml"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Zero-dependency MusicXML 3.1 (score-partwise) front-end and back-end for MusIR with exact rational timing."
+
+[dependencies]
+musir-core = { path = "../musir-core" }

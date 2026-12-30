@@ -1,0 +1,18 @@
+[package]
+name = "musir-ffi"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "C-ABI bindings (cdylib/rlib) for embedding the MusIR compiler ecosystem in C, C++, Python, and Go."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+musir-core = { path = "../musir-core" }
+musir-musicxml = { path = "../musir-musicxml" }
+musir-wsnl = { path = "../musir-wsnl" }
+musir-sbml = { path = "../musir-sbml" }
+musir-mll = { path = "../musir-mll" }
+musir-gml = { path = "../musir-gml" }

@@ -1,0 +1,9 @@
+[package]
+name = "musir-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Zero-dependency universal symbolic music intermediate representation (IR), exact rational time, axiom validator, structural invariants, and cognitive edit distance."
+
+[dependencies]

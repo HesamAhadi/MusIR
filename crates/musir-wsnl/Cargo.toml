@@ -1,0 +1,10 @@
+[package]
+name = "musir-wsnl"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Western Staff Notation Language (WSNL) parser, jump resolver, static semantic validator (E-W001..W-W001), decoder, and encoder for MusIR."
+
+[dependencies]
+musir-core = { path = "../musir-core" }
