@@ -10,7 +10,7 @@
 [![C-ABI](https://img.shields.io/badge/FFI-C--ABI%20%2F%20Python%20%2F%20C%2B%2B-blue.svg)](include/musir.h)
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 
-*Exact Rational Time ($\mathbb{Q}_{\ge 0}$) • 6-Way Lossless Hub-and-Spoke Translation • $O(N \log N)$ Suffix-Array Loop Discovery • $O(n^3)$ Hungarian Voice Separation • Standalone SVG Graph Topology • Native C-ABI*
+<p><em>Exact Rational Time (ℚ<sub>≥0</sub>) • 6-Way Lossless Hub-and-Spoke Translation • O(N log N) Suffix-Array Loop Discovery • O(n<sup>3</sup>) Hungarian Voice Separation • Standalone SVG Graph Topology • Native C-ABI</em></p>
 
 </div>
 
